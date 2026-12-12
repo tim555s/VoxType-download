@@ -1,0 +1,8 @@
+sherpa_onnx==1.12.40
+sherpa-onnx-core==1.12.40
+numpy==2.5.5
+sounddevice==0.5.6
+comtypes==1.5.0
+pillow==13.0.0
+OpenCC==1.4.2
+uiautomation==2.0.29

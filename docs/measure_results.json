@@ -1,0 +1,180 @@
+{
+  "stats": {
+    "n": 15,
+    "T1_e2e_mean": 0.297419166666441,
+    "T1_e2e_max": 0.38141859999996086,
+    "T2_e2e_mean": 0.8733747199999925,
+    "T2_e2e_max": 0.9602763000002597,
+    "CER_default_mean": 0.03831168831168831,
+    "CER_default_max": 0.16666666666666666,
+    "CER_written_mean": 0.12716450216450217,
+    "CER_written_max": 0.25
+  },
+  "rows": [
+    {
+      "file": "c01.wav",
+      "ref": "唔該幫我開咗呢個檔案先",
+      "out_default": "唔該幫我開咗，呢個檔案先。",
+      "out_written": "不該幫我開了，呢個檔案先。",
+      "cer_default": 0.0,
+      "cer_written": 0.18181818181818182,
+      "t1_e2e": 0.38141859999996086,
+      "t2_e2e": 0.9602763000002597,
+      "inject": "InjectResult.OK"
+    },
+    {
+      "file": "c02.wav",
+      "ref": "今日嘅會議改咗去下晝3點",
+      "out_default": "今日嘅會議改咗去下晝三點。",
+      "out_written": "今日的會議改了去下晝三點。",
+      "cer_default": 0.0,
+      "cer_written": 0.16666666666666666,
+      "t1_e2e": 0.3020875000001979,
+      "t2_e2e": 0.8807849999993778,
+      "inject": "InjectResult.OK"
+    },
+    {
+      "file": "c03.wav",
+      "ref": "你得唔得閒幫我睇下呢封email",
+      "out_default": "你得唔得閒幫我睇下，呢封 email 。",
+      "out_written": "你得不行閒幫我睇下，呢封 email 。",
+      "cer_default": 0.0,
+      "cer_written": 0.125,
+      "t1_e2e": 0.3192218000003777,
+      "t2_e2e": 0.8983962000002066,
+      "inject": "InjectResult.OK"
+    },
+    {
+      "file": "c04.wav",
+      "ref": "個報價下晝之前要send俾客",
+      "out_default": "報價下晝之前要 send俾下。",
+      "out_written": "報價下晝之前要 send給下。",
+      "cer_default": 0.14285714285714285,
+      "cer_written": 0.21428571428571427,
+      "t1_e2e": 0.2926694999987376,
+      "t2_e2e": 0.8678994000001694,
+      "inject": "InjectResult.OK"
+    },
+    {
+      "file": "c05.wav",
+      "ref": "我想約張三傾嗰個project",
+      "out_default": "我想約張三傾嗰個 project。",
+      "out_written": "我想約張三傾那個 project。",
+      "cer_default": 0.0,
+      "cer_written": 0.06666666666666667,
+      "t1_e2e": 0.3000628999998298,
+      "t2_e2e": 0.8758577999997215,
+      "inject": "InjectResult.OK"
+    },
+    {
+      "file": "c06.wav",
+      "ref": "部電腦好慢可能要重啟一次",
+      "out_default": "部電腦好慢可能要仲睇一次。",
+      "out_written": "部電腦好慢可能要仲睇一次。",
+      "cer_default": 0.16666666666666666,
+      "cer_written": 0.16666666666666666,
+      "t1_e2e": 0.29398369999944407,
+      "t2_e2e": 0.8691316999993433,
+      "inject": "InjectResult.OK"
+    },
+    {
+      "file": "c07.wav",
+      "ref": "請將呢段文字轉做書面語",
+      "out_default": "請將呢段文字轉做書面語。",
+      "out_written": "請將呢段文字轉做書面語。",
+      "cer_default": 0.0,
+      "cer_written": 0.0,
+      "t1_e2e": 0.29679179999948246,
+      "t2_e2e": 0.8708793999994668,
+      "inject": "InjectResult.OK"
+    },
+    {
+      "file": "c08.wav",
+      "ref": "聽日朝早9點喺公司見",
+      "out_default": "聽日朝早九點喺公司見。",
+      "out_written": "聽日朝早九點在公司見。",
+      "cer_default": 0.0,
+      "cer_written": 0.1,
+      "t1_e2e": 0.279203599999164,
+      "t2_e2e": 0.854832200000601,
+      "inject": "InjectResult.OK"
+    },
+    {
+      "file": "c09.wav",
+      "ref": "份報告加埋圖同表格",
+      "out_default": "份報告加埋圖同表格。",
+      "out_written": "份報告加埋圖同表格。",
+      "cer_default": 0.0,
+      "cer_written": 0.0,
+      "t1_e2e": 0.2711598999994749,
+      "t2_e2e": 0.8485746999976982,
+      "inject": "InjectResult.OK"
+    },
+    {
+      "file": "c10.wav",
+      "ref": "唔該複製呢個檔案去U盤",
+      "out_default": "唔該複製呢個檔案向 u 盤。",
+      "out_written": "不該複製呢個檔案向 u 盤。",
+      "cer_default": 0.09090909090909091,
+      "cer_written": 0.18181818181818182,
+      "t1_e2e": 0.2897532000006322,
+      "t2_e2e": 0.8665674000003492,
+      "inject": "InjectResult.OK"
+    },
+    {
+      "file": "c11.wav",
+      "ref": "個客話價太貴想打折",
+      "out_default": "個客話價太貴想打折。",
+      "out_written": "個客話價太貴想打折。",
+      "cer_default": 0.0,
+      "cer_written": 0.0,
+      "t1_e2e": 0.26921719999882043,
+      "t2_e2e": 0.8439696999994339,
+      "inject": "InjectResult.OK"
+    },
+    {
+      "file": "c12.wav",
+      "ref": "我哋要喺星期五之前完成",
+      "out_default": "我哋要喺星期五之前完成。",
+      "out_written": "我們要在星期五之前完成。",
+      "cer_default": 0.0,
+      "cer_written": 0.18181818181818182,
+      "t1_e2e": 0.29487069999959203,
+      "t2_e2e": 0.8705703000014182,
+      "inject": "InjectResult.OK"
+    },
+    {
+      "file": "c13.wav",
+      "ref": "我幫你落咗個訂單請確認",
+      "out_default": "我幫你落咗個訂單請確認。",
+      "out_written": "我幫你落了個訂單請確認。",
+      "cer_default": 0.0,
+      "cer_written": 0.09090909090909091,
+      "t1_e2e": 0.29655189999903087,
+      "t2_e2e": 0.8721276999986003,
+      "inject": "InjectResult.OK"
+    },
+    {
+      "file": "c14.wav",
+      "ref": "用WiFi連印表機得唔得",
+      "out_default": "wifi 連印表機得唔得。",
+      "out_written": "wifi 連印表機得不行。",
+      "cer_default": 0.08333333333333333,
+      "cer_written": 0.25,
+      "t1_e2e": 0.2763618000008137,
+      "t2_e2e": 0.8471904000016366,
+      "inject": "InjectResult.OK"
+    },
+    {
+      "file": "c15.wav",
+      "ref": "個軟件更新咗要重新啟動",
+      "out_default": "個軟件更新咗要重新啓動。",
+      "out_written": "個軟件更新了要重新啓動。",
+      "cer_default": 0.09090909090909091,
+      "cer_written": 0.18181818181818182,
+      "t1_e2e": 0.2979334000010567,
+      "t2_e2e": 0.8735626000016055,
+      "inject": "InjectResult.OK"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "n_cores": 28,
+  "cpu_percent_single_core_mean": 0.0,
+  "cpu_percent_max": 0.0,
+  "cpu_percent_of_all_cores_mean": 0.0,
+  "ram_mb": 34.0,
+  "procs": [
+    [
+      "pythonw.exe",
+      6
+    ],
+    [
+      "pythonw.exe",
+      28
+    ]
+  ]
+}

@@ -1,0 +1,20 @@
+.venv/
+__pycache__/
+*.pyc
+models/
+dist/
+build/
+*.egg-info/
+.superpowers/
+
+# Cython 中間檔（每次 build 重新產生；唔使入 repo=冇用緩存）
+pcinput/*.c
+
+.cache/
+
+# 根目錄成品（用戶裁決）
+pcinput.exe
+_internal/
+
+# uiautomation 測試廢料
+@AutomationLog.txt
